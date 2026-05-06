@@ -1,0 +1,435 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7fb;
+  color: #26384d;
+}
+
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 270px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e5eaf0;
+  padding: 18px 14px;
+  overflow-y: auto;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.03);
+}
+
+.brand {
+  font-size: 23px;
+  font-weight: 800;
+  color: #0b6fb3;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.menu-group {
+  margin-bottom: 10px;
+}
+
+.dropdown-title {
+  width: 100%;
+  background: transparent;
+  color: #26384d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  padding: 12px 14px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.dropdown-title:hover {
+  background: #eef6ff;
+  color: #0b6fb3;
+}
+
+.dropdown {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.dropdown.open {
+  max-height: 700px;
+}
+
+.menu-link {
+  display: block;
+  padding: 10px 14px;
+  margin: 4px 0 4px 18px;
+  color: #65758b;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.menu-link:hover {
+  background: #eaf4ff;
+  color: #0b6fb3;
+  padding-left: 18px;
+}
+
+.menu-link.active {
+  background: linear-gradient(135deg, #0b6fb3, #1684d8);
+  color: white;
+  font-weight: 700;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 28px;
+  background: #f4f7fb;
+  overflow-y: auto;
+}
+
+.page,
+.dashboard-page {
+  width: 100%;
+}
+
+/* HEADER */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.page-header p {
+  color: #64748b;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.page-actions {
+  display: flex;
+  gap: 15px;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0b6fb3, #1684d8);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(11, 111, 179, 0.25);
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-light {
+  background: #ffffff;
+  color: #26384d;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-small {
+  background: #0b6fb3;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 8px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.card,
+.big-card,
+.stat-card,
+.status-card,
+.chart-card,
+.feed-card,
+.lot-card,
+.about-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: 0.2s;
+}
+
+.card:hover,
+.big-card:hover,
+.stat-card:hover,
+.chart-card:hover,
+.feed-card:hover,
+.lot-card:hover,
+.about-card:hover {
+  transform: translateY(-3px);
+}
+
+.card h2,
+.chart-card h3,
+.feed-card h3 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.card p,
+.big-card p,
+.stat-card p,
+.lot-card p,
+.feed-item p {
+  color: #64748b;
+}
+
+/* DASHBOARD */
+.dashboard-cards,
+.stats-grid,
+.payment-summary,
+.user-summary,
+.permission-summary,
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.dashboard-cards {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+.big-card {
+  border-left: 5px solid #0b6fb3;
+}
+
+.big-card h2,
+.stat-card h2 {
+  font-size: 46px;
+  color: #0b6fb3;
+  margin: 10px 0;
+}
+
+.big-card span,
+.card span {
+  color: #64748b;
+}
+
+.status-card {
+  background: linear-gradient(135deg, #0874b8, #1684d8);
+  color: white;
+}
+
+.status-card p,
+.status-card span {
+  color: #dceeff;
+}
+
+.status-card h2 {
+  color: white;
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.dashboard-grid,
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.bars {
+  height: 260px;
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.bar {
+  width: 30px;
+  background: #e2e8f0;
+  border-radius: 8px 8px 0 0;
+  transition: 0.3s;
+}
+
+.bar:hover {
+  background: #94a3b8;
+}
+
+.bar.active {
+  background: linear-gradient(180deg, #1684d8, #0b6fb3);
+}
+
+.bar.purple {
+  background: #62598a;
+}
+
+/* FEED */
+.feed-item {
+  border-left: 4px solid #0b6fb3;
+  padding-left: 15px;
+  margin-bottom: 24px;
+}
+
+.feed-item strong {
+  color: #1e293b;
+}
+
+.feed-item p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.feed-item small {
+  color: #0b6fb3;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+table th,
+table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e5eaf0;
+  text-align: left;
+  font-size: 14px;
+}
+
+table th {
+  background: #f1f5f9;
+  color: #26384d;
+  font-weight: 800;
+}
+
+table td {
+  color: #475569;
+}
+
+/* STATUS BADGE */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.status.active {
+  background: #e8fff0;
+  color: #20b15a;
+}
+
+.status.inactive {
+  background: #fff0f0;
+  color: #ef4444;
+}
+
+/* PARKING CARDS */
+.lot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.lot-card h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.lot-card h2 {
+  margin-top: 15px;
+  color: #0b6fb3;
+}
+
+/* ABOUT */
+.about-card h3 {
+  color: #0b6fb3;
+  margin-bottom: 10px;
+}
+
+.about-card span {
+  display: block;
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfd8e3;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .dashboard-cards,
+  .stats-grid,
+  .payment-summary,
+  .user-summary,
+  .permission-summary,
+  .about-grid,
+  .dashboard-grid,
+  .content-grid,
+  .lot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 230px;
+  }
+}
