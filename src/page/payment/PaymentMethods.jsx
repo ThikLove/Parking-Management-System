@@ -1,3 +1,5 @@
+import CardPage from "../../components/design/CardPage";
+
 export default function PaymentMethods() {
-  return <h1>Payment Methods</h1>;
+  return <CardPage title="Payment Methods" endpoint="/payment-methods" />;
 }

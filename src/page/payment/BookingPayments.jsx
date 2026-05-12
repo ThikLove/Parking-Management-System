@@ -1,3 +1,5 @@
+import FormListPage from "../../components/design/FormListPage";
+
 export default function BookingPayments() {
-  return <h1>Booking Payments</h1>;
+  return <FormListPage title="Booking Payments" endpoint="/booking-payments" />;
 }

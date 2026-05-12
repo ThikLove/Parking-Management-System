@@ -1,3 +1,5 @@
+import TimelinePage from "../../components/design/TimelinePage";
+
 export default function PaymentTransactions() {
-  return <h1>Payment Transactions</h1>;
+  return <TimelinePage title="Payment Transactions" endpoint="/payment-transactions" />;
 }

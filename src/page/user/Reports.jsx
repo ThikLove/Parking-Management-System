@@ -1,3 +1,5 @@
+import DataTablePage from "../../components/design/DataTablePage";
+
 export default function Reports() {
-  return <h1>Reports</h1>;
+  return <DataTablePage title="Reports" endpoint="/reports" />;
 }

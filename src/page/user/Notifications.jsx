@@ -1,3 +1,5 @@
+import TimelinePage from "../../components/design/TimelinePage";
+
 export default function Notifications() {
-  return <h1>Notifications</h1>;
+  return <TimelinePage title="Notifications" endpoint="/notifications" />;
 }

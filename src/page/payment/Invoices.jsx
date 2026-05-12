@@ -1,3 +1,5 @@
+import DataTablePage from "../../components/design/DataTablePage";
+
 export default function Invoices() {
-  return <h1>Invoices</h1>;
+  return <DataTablePage title="Invoices" endpoint="/invoices" />;
 }

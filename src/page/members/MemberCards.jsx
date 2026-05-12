@@ -1,3 +1,5 @@
+import GridPage from "../../components/design/GridPage";
+
 export default function MemberCards() {
-  return <h1>Member Cards</h1>;
+  return <GridPage title="Member Cards" endpoint="/member-cards" />;
 }

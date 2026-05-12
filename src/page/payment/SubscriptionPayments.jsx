@@ -1,3 +1,5 @@
+import FormListPage from "../../components/design/FormListPage";
+
 export default function SubscriptionPayments() {
-  return <h1>Subscription Payments</h1>;
+  return <FormListPage title="Subscription Payments" endpoint="/subscription-payments" />;
 }

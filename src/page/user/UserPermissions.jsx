@@ -1,3 +1,5 @@
+import DataTablePage from "../../components/design/DataTablePage";
+
 export default function UserPermissions() {
-  return <h1>User Permissions</h1>;
+  return <DataTablePage title="User Permissions" endpoint="/user-permissions" />;
 }

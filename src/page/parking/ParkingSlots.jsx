@@ -1,3 +1,5 @@
+import GridPage from "../../components/design/GridPage";
+
 export default function ParkingSlots() {
-  return <h1>Parking Slots</h1>;
+  return <GridPage title="Parking Slots" endpoint="/parking-slots" />;
 }

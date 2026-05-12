@@ -1,3 +1,5 @@
+import CardPage from "../../components/design/CardPage";
+
 export default function ParkingLots() {
-  return <h1>Parking Lots</h1>;
+  return <CardPage title="Parking Lots" endpoint="/parking-lots" />;
 }

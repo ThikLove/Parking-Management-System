@@ -1,3 +1,5 @@
+import TimelinePage from "../../components/design/TimelinePage";
+
 export default function MemberNotifications() {
-  return <h1>Member Notifications</h1>;
+  return <TimelinePage title="Member Notifications" endpoint="/member-notifications" />;
 }

@@ -1,3 +1,5 @@
+import DataTablePage from "../../components/design/DataTablePage";
+
 export default function PaymentTickets() {
-  return <h1>Payment Tickets</h1>;
+  return <DataTablePage title="Payment Tickets" endpoint="/payment-tickets" />;
 }

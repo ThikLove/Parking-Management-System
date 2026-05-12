@@ -1,3 +1,5 @@
+import CardPage from "../../components/design/CardPage";
+
 export default function Shifts() {
-  return <h1>Shifts</h1>;
+  return <CardPage title="Shifts" endpoint="/shifts" />;
 }

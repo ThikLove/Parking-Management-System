@@ -1,3 +1,5 @@
+import GridPage from "../../components/design/GridPage";
+
 export default function Gates() {
-  return <h1>Gates</h1>;
+  return <GridPage title="Gates" endpoint="/gates" />;
 }
